@@ -1,6 +1,7 @@
 <?php
     class DataBase{
         #  Conexion Azure
+        //Comentario prueba
         public static function connection(){
             $hostname = "entreu2-infrati.mysql.database.azure.com";
             $port = "3306";
